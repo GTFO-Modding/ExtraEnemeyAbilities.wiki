@@ -32,7 +32,7 @@ Example config showing all valid config options
   }
 }
 ```
-**Exploder Config**
+## Exploder Config
 
 ### Radius
 The size of the explosion, float.
@@ -55,12 +55,12 @@ Will prevent detonation on death if set to true, bool.
 ### ColorData
 The color of the exploder, RGBA.
 
-**Immortal Config**
+## Immortal Config
 
 ### Immortal
 Set to true to make the enemy impervious to all damage, bool.
 
-**EMPConfigs**
+## EMPConfigs
 ### VERY BUGGY, EXPECT THIS TO BREAK EVERYTHING IF USED
 
 ### Radius
