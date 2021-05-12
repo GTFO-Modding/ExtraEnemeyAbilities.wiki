@@ -61,7 +61,7 @@ The color of the exploder, RGBA.
 Set to true to make the enemy impervious to all damage, bool.
 
 ## EMPConfigs
-### VERY BUGGY, EXPECT THIS TO BREAK EVERYTHING IF USED
+### VERY BROKEN, EXPECT THIS TO BREAK EVERYTHING IF USED
 
 ### Radius
 The range of the EMP effect, float
