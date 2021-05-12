@@ -24,11 +24,15 @@ Example config showing all valid config options
     }
   },
   "ImmortalConfigs": {
-    "Immortal": true
+    "1": {
+        "Immortal": true
+    }
   },
   "EMPConfigs": {
+    "1": {
     "Radius": 1.0,
     "Duration": 1.0
+    }
   }
 }
 ```
